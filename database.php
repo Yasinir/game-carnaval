@@ -1,7 +1,10 @@
 
 <?php
 
-include (".env");
+$servername = "localhost";
+$username = "root";
+$password = "Y.a.sin81";
+$dbname = "yasin";
 
 $conn = mysqli_connect(
     $servername,
